@@ -1,0 +1,10 @@
+# Netlify configuration for a static single-page app
+[build]
+  publish = "."
+  command = ""
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = true
